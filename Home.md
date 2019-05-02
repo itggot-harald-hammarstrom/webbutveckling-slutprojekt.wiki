@@ -17,3 +17,11 @@ Vad gick mindre bra?
 Blev inte klar med mina collapsibles.
 Vad ska jag göra nästa gång? 
 Jag ska fortsätta med min framsida och göra klart mina collapsibles för och sedan fylla den med innehåll. Sedan ska jag fortsätta med mina andra sidor.
+
+05-2
+Vad gick bra? 
+Jag blev äntligen klar med mina collapsables vilket var skönt. Använde mig dock av hjälp men vad som är klart är klart.
+Vad gick mindre bra?
+Är ganska nöjd men trodde att det skulle gå snabbare så behöver nog jobba lite hemma med sidans innehåll.
+Vad ska jag göra nästa gång?
+Nästa gång ska jag fylla min sida med innehåll samt göra de andra sidorna men jag känner att jag är klar med de svårare momenten på mobilsidan.
