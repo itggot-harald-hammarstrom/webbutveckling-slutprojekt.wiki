@@ -25,3 +25,7 @@ Vad gick mindre bra?
 Är ganska nöjd men trodde att det skulle gå snabbare så behöver nog jobba lite hemma med sidans innehåll.
 Vad ska jag göra nästa gång?
 Nästa gång ska jag fylla min sida med innehåll samt göra de andra sidorna men jag känner att jag är klar med de svårare momenten på mobilsidan.
+
+05-12
+Sista inlämning:
+Jag är inte särskilt nöjd. Har stöt på problem jag inte kan lösa och har bara gjort för mobile då jag har än en gång varit dåligt med min tidsplanering. Kommer självklart komplimentera ifall jag får chansen.
