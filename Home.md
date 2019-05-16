@@ -29,3 +29,9 @@ Nästa gång ska jag fylla min sida med innehåll samt göra de andra sidorna me
 05-12
 Sista inlämning:
 Jag är inte särskilt nöjd. Har stöt på problem jag inte kan lösa och har bara gjort för mobile då jag har än en gång varit dåligt med min tidsplanering. Kommer självklart komplimentera ifall jag får chansen.
+
+05-16 
+Vad gick bra?
+Fick lösa mina problem med textbredden på collapsablen samt det andra problemet med bordern.
+Vad ska jag göra nästa gång?
+Nästa gång ska jag bara skriva en liten del sedan anpassa för desktop med hjälp av mediaqueries.
